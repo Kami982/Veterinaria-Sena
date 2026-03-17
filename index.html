@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Centro Veterinario Caninos y Felinos</title>
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="logo-container">
+                <div class="logo">
+                    <div class="logo-icon">
+                        <div class="paw-print">
+                            <div class="pad"></div>
+                            <div class="pad"></div>
+                            <div class="pad"></div>
+                            <div class="pad"></div>
+                            <div class="pad"></div>
+                        </div>
+                    </div>
+                    <div class="logo-text">
+                        <h1>CENTRO VETERINARIO</h1>
+                        <h2>Caninos y Felinos</h2>
+                    </div>
+                </div>
+            </div>
+            
+            <nav class="navbar">
+                <ul>
+                    <li><a href="#servicios" class="nav-link">Servicios.</a></li>
+                    <li><a href="#productos" class="nav-link">Productos.</a></li>
+                    <li><a href="#guarderia" class="nav-link">Guardería.</a></li>
+                    <li><a href="#promociones" class="nav-link">Promociones.</a></li>
+                    <li><a href="#consejos" class="nav-link">Consejos.</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main class="main-content">
+            <section class="articles-section">
+                <article class="card article-card" id="consejos">
+                    <div class="article-image">
+                        <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?ixlib=rb-1.2.1&auto=format&fit=crop&w=300&h=200&q=80" alt="Perro feliz">
+                    </div>
+                    <div class="article-content">
+                        <h3>Cuidados y educación para su perro</h3>
+                        <p>Equam, ium fugiandebis sit, qui occab ipienihit as moluptatur rem et liquis et ulparci psanis mo voluptia volupta pa et, offictur? Dussde volore, que peribus sapist, sande volenis sunt. Una alimentación balanceada y ejercicio diario son fundamentales para su bienestar.</p>
+                        <a href="#" class="read-more" data-topic="cuidados-perro">Ver más...</a>
+                    </div>
+                </article>
+
+                <article class="card article-card">
+                    <div class="article-image">
+                        <img src="https://images.unsplash.com/photo-1517423440428-a5a00ad493e8?ixlib=rb-1.2.1&auto=format&fit=crop&w=300&h=200&q=80" alt="Gato en transportadora">
+                    </div>
+                    <div class="article-content">
+                        <h3>Salir de viaje con su mascota</h3>
+                        <p>Equam, ium fugiandebis sit, qui occab ipienihit as moluptatur rem et liquis et ulparci psanis mo voluptia volupta pa et, offictur? Dussde volore, que peribus sapist, sande volenis sunt. Asegúrese de llevar su documentación, agua fresca y hacer paradas frecuentes.</p>
+                        <a href="#" class="read-more" data-topic="viaje-mascota">Ver más...</a>
+                    </div>
+                </article>
+
+                <article class="card article-card" id="servicios">
+                    <div class="article-image">
+                        <img src="https://images.unsplash.com/photo-1576201836106-db1758fd1c97?ixlib=rb-1.2.1&auto=format&fit=crop&w=300&h=200&q=80" alt="Servicios veterinarios">
+                    </div>
+                    <div class="article-content">
+                        <h3>Servicios Veterinarios</h3>
+                        <p>Ofrecemos consultas médicas, vacunación, cirugías, laboratorio clínico y emergencias las 24 horas. Contamos con profesionales altamente capacitados y equipo de última tecnología.</p>
+                        <a href="#" class="read-more" data-topic="servicios">Ver más...</a>
+                    </div>
+                </article>
+            </section>
+
+            <aside class="appointment-sidebar">
+                <div class="card appointment-card">
+                    <h3>Solicitar cita médica</h3>
+                    <form id="appointmentForm">
+                        <div class="form-group">
+                            <label for="mascota">Mascota:</label>
+                            <input type="text" id="mascota" name="mascota" placeholder="Ingrese Nombre" required>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group half">
+                                <label for="edad">Edad:</label>
+                                <input type="number" id="edad" name="edad" min="0" max="30" value="0">
+                            </div>
+                            
+                            <div class="form-group half">
+                                <label for="raza">Raza:</label>
+                                <input type="text" id="raza" name="raza" placeholder="Raza">
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group half">
+                                <label for="fecha">Fecha:</label>
+                                <input type="date" id="fecha" name="fecha" required>
+                            </div>
+                            
+                            <div class="form-group half">
+                                <label for="hora">Hora:</label>
+                                <input type="time" id="hora" name="hora" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="amo">Amo:</label>
+                            <input type="text" id="amo" name="amo" placeholder="Ingrese Nombre" required>
+                        </div>
+                        
+                        <button type="submit" class="btn-submit">Validar CITA</button>
+                    </form>
+                    <div id="mensajeCita" class="mensaje-cita"></div>
+                </div>
+
+                <div class="card info-card" id="productos">
+                    <h3>Nuestros Productos</h3>
+                    <p>Alimentos balanceados, accesorios, juguetes, medicamentos y más. Todo para el bienestar de tu mascota.</p>
+                    <button class="btn-info" onclick="mostrarInfo('productos')">Ver productos</button>
+                </div>
+
+                <div class="card info-card" id="guarderia">
+                    <h3>Guardería Canina y Felina</h3>
+                    <p>Espacio seguro y divertido para tu mascota mientras trabajas o viajas. Incluye alimentación, paseos y atención veterinaria.</p>
+                    <button class="btn-info" onclick="mostrarInfo('guarderia')">Conocer más</button>
+                </div>
+
+                <div class="card info-card" id="promociones">
+                    <h3>Promociones Especiales</h3>
+                    <p>Descuentos en paquetes de vacunación, planes de bienestar y promociones mensuales para nuestros clientes frecuentes.</p>
+                    <button class="btn-info" onclick="mostrarInfo('promociones')">Ver promociones</button>
+                </div>
+            </aside>
+        </main>
+
+        <footer class="footer">
+            <div class="contact-info">
+                <p>Contáctenos</p>
+                <p>Línea gratuita 018000-00001</p>
+                <p>Correo: preguntas@caninosyfelinos.com</p>
+                <p>📱 Síguenos en redes: @caninosyfelinos</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="js/js.js"></script>
+</body>
+</html>
